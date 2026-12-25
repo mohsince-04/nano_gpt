@@ -1,0 +1,5 @@
+FROM ./nano.gguf
+TEMPLATE "{{ .Prompt }}"
+PARAMETER num_ctx 256
+PARAMETER num_predict 40
+PARAMETER temperature 0.2

@@ -1,0 +1,8 @@
+__pycache__/
+micro_gpt_rs/target/
+micro_gpt_rs/fixtures/
+*.pt
+*.bin
+*.gguf
+*.log
+input*
